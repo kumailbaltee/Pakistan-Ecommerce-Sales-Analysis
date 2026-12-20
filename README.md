@@ -31,6 +31,31 @@ The goal is to use Python and data analysis techniques to understand the dataset
 - Category-wise estimated product value
 - Data visualization using charts
 
+## Visualizations
+
+The following charts illustrate the key patterns identified during the analysis.
+
+### 1. Monthly Orders Trend
+![Monthly Orders Trend](reports/monthly_orders_trend.png)
+
+### 2. Monthly Orders Bar Chart
+![Monthly Orders Bar Chart](reports/monthly_orders_bar_chart.png)
+
+### 3. Monthly Sales Trend
+![Monthly Sales Trend](reports/monthly_sales_trend.png)
+
+### 4. November Category Comparison
+![November Category Comparison](reports/november_category_comparison.png)
+
+### 5. Order Status Distribution
+![Order Status Distribution](reports/order_status_distribution.png)
+
+### 6. Top 10 Categories by Estimated Value
+![Top 10 Categories](reports/top_10_categories_value.png)
+
+### 7. Top 10 Payment Methods
+![Top 10 Payment Methods](reports/top_10_payment_methods.png)
+
 ## Key Findings
 - Mobiles & Tablets had the highest number of product records.
 - Cash on Delivery (COD) was the most frequently used payment method.
